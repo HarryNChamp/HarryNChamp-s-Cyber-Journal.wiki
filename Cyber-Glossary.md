@@ -11,3 +11,5 @@ A threat is anything that can exploit a vulnerability. A threat requires a vulne
 Attackers can be a lot of things, they don't have to just be professional.
 
 Risk: How likely something is to happen vs. how bad the consequences are.
+
+Adversaries are groups or organizations that are threatening the integrity of a organization or person's security.
