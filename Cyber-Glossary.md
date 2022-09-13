@@ -2,3 +2,4 @@ OSINT: Open Source Intelligence. Any information that can be accessed legally. F
 
 Hacking: To use technology for purposes other than what it was meant for. 
 
+DDoS: Distributed Denial of Service
