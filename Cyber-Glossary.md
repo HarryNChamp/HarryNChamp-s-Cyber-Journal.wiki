@@ -3,3 +3,11 @@ OSINT: Open Source Intelligence. Any information that can be accessed legally. F
 Hacking: To use technology for purposes other than what it was meant for. 
 
 DDoS: Distributed Denial of Service
+
+Vulnerabilities are weaknesses. When a vulnerability is trying to be exploited, its an attack. An attack is any kind of malicious activity that attempts to collect, disrupt, deny, degrade, or destroy information system resources.
+
+A threat is anything that can exploit a vulnerability. A threat requires a vulnerability. A threat can be of many shapes, be it natural, accidental, or intentional.
+
+Attackers can be a lot of things, they don't have to just be professional.
+
+Risk: How likely something is to happen vs. how bad the consequences are.
