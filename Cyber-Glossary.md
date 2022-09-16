@@ -15,3 +15,5 @@ Risk: How likely something is to happen vs. how bad the consequences are.
 Adversaries are groups or organizations that are threatening the integrity of a organization or person's security.
 
 APT: Advanced Persistent Threat They are good at what they do and they’re persistent. Therefore, an Advanced Persistent Threat. Mission focused.
+
+SHA-2: Secure Hash Algorithm 2. A hash system that protects passwords.
