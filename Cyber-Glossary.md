@@ -17,3 +17,23 @@ Adversaries are groups or organizations that are threatening the integrity of a 
 APT: Advanced Persistent Threat They are good at what they do and they’re persistent. Therefore, an Advanced Persistent Threat. Mission focused.
 
 SHA-2: Secure Hash Algorithm 2. A hash system that protects passwords.
+
+Worm: Malware that can reproduce itself for the purposes of spreading itself to other computers in the network. Particularly nasty, worms can either be simply a means of slowing down a system by eating up resources, or by committing exploits such as installing back doors or stealing data.
+
+VPN: An acronym standing for Virtual Private Network, a VPN is a method of connecting a series of computers and devices in a private encrypted network, with each user's IP address being replaced by the VPN's IP address. Users get Internet anonymity, making it difficult for hackers to attack.
+
+Botnet: A network of computers that have been infected with a virus, and now are working continuously in order to create security breaches.
+
+Hash Collision: When a hashing algorithm creates the same hash from different passwords.
+
+Symmetric vs. Assymetric Encryption: Symmetric encryption has only one code, or key. Asymmetric encryption uses numerous keys
+
+Cryptology: The study of concealing conversation in code
+
+Security Controls: controls that protect the assets of an organization from all threats, with a primary focus on external threats
+
+McCumber Cube: A cube that goes through Information Characteristics, Information States, and Security Countermeasures.
+
+OSINT: Open Source Intelligence. Information of potential intelligence value that is available to the general public
+
+Trust: The belief in the competence of a machine or sensor to act dependably, securely and reliably within a specified context.
