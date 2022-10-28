@@ -37,3 +37,7 @@ McCumber Cube: A cube that goes through Information Characteristics, Information
 OSINT: Open Source Intelligence. Information of potential intelligence value that is available to the general public
 
 Trust: The belief in the competence of a machine or sensor to act dependably, securely and reliably within a specified context.
+
+Main Tenets of Information Security: Confidentiality, Integrity, Authenticity, Non-repudiation
+
+
