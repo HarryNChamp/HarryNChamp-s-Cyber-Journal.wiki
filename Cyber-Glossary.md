@@ -40,4 +40,6 @@ Trust: The belief in the competence of a machine or sensor to act dependably, se
 
 Main Tenets of Information Security: Confidentiality, Integrity, Authenticity, Non-repudiation
 
+Rainbow table: a precomputed table for caching the output of cryptographic hash functions, usually for cracking password hashes.
+
 
