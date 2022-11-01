@@ -42,4 +42,18 @@ Main Tenets of Information Security: Confidentiality, Integrity, Authenticity, N
 
 Rainbow table: a precomputed table for caching the output of cryptographic hash functions, usually for cracking password hashes.
 
+How do Hashes work? A hash function maps digital data of arbitrary size to digital data of fixed size.
+
+Uses of hash functions: Digital signatures, password files, Intrusion/Virus Detection, File signature, random number generator, File synchronization
+
+Secure Hash Algorithms: a family of cryptographic functions designed to keep data secured.
+
+Back Door: A cipher design fault that allows access to a system who discover the secret.
+
+Symmetric Cipher: Cipher that uses the same key to encrypt as well as to decrypt the data.
+
+Asymmetric Cipher: Cipher that uses different keys to encrypt and decrypt.
+
+
+
 
