@@ -54,6 +54,12 @@ Symmetric Cipher: Cipher that uses the same key to encrypt as well as to decrypt
 
 Asymmetric Cipher: Cipher that uses different keys to encrypt and decrypt.
 
+Non-Repudiation: The ability to ensure that a party to a contract or a communication cannot deny the authenticity of their signature on a document or the sending of a message that they originated.
+
+Applications in which Cryptography is used: SSH (Secure Shell), SSL/TLS (Secure Sockets Layer/Transport Layer Security), IPSec (IP Security), VPN (Virtual Private Network), PGP (Pretty Good Privacy), Bluetooth Pairing and Communication Protocols
+
+
+
 
 
 
