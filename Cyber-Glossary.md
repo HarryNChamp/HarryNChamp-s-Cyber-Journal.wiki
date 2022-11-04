@@ -58,6 +58,24 @@ Non-Repudiation: The ability to ensure that a party to a contract or a communica
 
 Applications in which Cryptography is used: SSH (Secure Shell), SSL/TLS (Secure Sockets Layer/Transport Layer Security), IPSec (IP Security), VPN (Virtual Private Network), PGP (Pretty Good Privacy), Bluetooth Pairing and Communication Protocols
 
+Salt: A random string of data used to modify a password hash.
+
+Hash Functions must be one way, avoid collisions, and produce fixed length outputs.
+
+Caesar Cipher: Cipher that shifts the alphabet a number of characters based on the key.
+
+Message Digest: A fixed sized fingerprint of data.
+
+Any change in the message will invalidate the signature in Asymmetric encryption.
+
+Recipient's public key is used by the sender to encrypt a file to send to the recipient.
+
+Most websites take advantage of cryptography through public key infrastructures.
+
+Non-repudiation: Prevents one party from denying actions they carried out.
+
+Symmetric keys can be just as secure as Asymmetric keys.
+
 
 
 
