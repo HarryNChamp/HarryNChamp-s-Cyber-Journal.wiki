@@ -76,6 +76,23 @@ Non-repudiation: Prevents one party from denying actions they carried out.
 
 Symmetric keys can be just as secure as Asymmetric keys.
 
+Standardized protocol for the request and transfer of documents: HTTP
+
+<head> <strong> <script> are examples of : tags
+
+In html <head> is for: page metadata used by the browser but not displayed.
+
+HTML forms are used to request input from the user through a browser
+
+A Web Shell is: a malicious script used to compromise web sites and launch attacks.
+
+PHP:A popular server side scripting language for dynamic web pages
+
+EXIF: is a common example of metadata
+
+Forensics: Application of Science to solve a legal problem
+
+
 
 
 
