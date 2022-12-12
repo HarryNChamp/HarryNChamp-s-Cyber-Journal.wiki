@@ -92,6 +92,32 @@ EXIF: is a common example of metadata
 
 Forensics: Application of Science to solve a legal problem
 
+HTML: Hyper Text Markup Language, it's the most common website programming language.
+
+URLs: Essentially an address for a website 
+
+HTML Element: Defines the whole document
+
+HTML Tag: Defines an element
+
+HTML Attribute: Attributes define how an element looks and acts
+
+HTML Form: Collects user input
+
+HTML Query String: A set of characters put onto the URL
+
+HTML Parameter and Value: These two compliment each other as value sets the value for the parameter.
+
+Static and Dynamic Web Pages: Static web pages show the same content for everyone whereas dynamic web pages display unique content to each visitor.
+
+Server side scripting: Programs that run on a web server to generate dynamic web page.
+
+Client Side Scripting: When scripts are ran through the client's devices.
+
+Social Engineering: The act of engineering someone to do what you want through manipulation. The 6 principle of persuasion are reciprocity, commitment and consistency, consensus or social proof, authority, liking and scarcity. Some techniques are convincing someone that you are someone else to get their credentials.
+
+
+
 
 
 
