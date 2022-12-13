@@ -114,7 +114,7 @@ Server side scripting: Programs that run on a web server to generate dynamic web
 
 Client Side Scripting: When scripts are ran through the client's devices.
 
-Social Engineering: The act of engineering someone to do what you want through manipulation. The 6 principle of persuasion are reciprocity, commitment and consistency, consensus or social proof, authority, liking and scarcity. Some techniques are convincing someone that you are someone else to get their credentials.
+Social Engineering: The act of engineering someone to do what you want through manipulation. The 6 principle of persuasion are reciprocity, commitment and consistency, consensus or social proof, authority, liking and scarcity. A technique would be: convincing someone that you are someone else to get their credentials.
 
 
 
